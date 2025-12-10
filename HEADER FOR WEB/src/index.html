@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Responsive Header</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+       
+        .header-main-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: flex-end; 
+        }
+
+        .header-content {
+            
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 0 1rem;
+        }
+
+        .top-info-bar {
+           
+            font-size: 11px;
+            font-weight: bold;
+            color: seashell;
+            padding-top: 5px;
+            padding-bottom: 2px;
+        }
+
+        .nav-buttons-row {
+         
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-grow: 1;
+        }
+
+        
+        #menu {
+            flex-grow: 1; 
+            padding-right: 1rem; 
+        }
+
+        .nav-buttons-row .button-container {
+           
+            flex-shrink: 0; 
+            margin-bottom: 5px; 
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="w-full bg-[#0060aa]">
+        <div class="header-main-container">
+
+            <div class="logo-container shrink-0">
+                <img src="/logo.png" alt="Logo" class="w-24 h-auto object-contain" />
+            </div>
+
+            <div class="header-content">
+
+                <div class="top-info-bar pb-5">
+                    FOR APPOINTMENT / INFORMATION 0335-4220080, 040-4220080
+                </div>
+
+                <div class="nav-buttons-row">
+
+                    <nav id="menu" class="hidden md:flex md:items-center text-gray-100 pb-7 md:w-auto">
+                        <ul class="flex flex-col md:flex-row gap-8 pl-20  md:space-x-4 list-none">
+                            <li><a href="#"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">Home</a>
+                            </li>
+                            <li><a href="#"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">About</a>
+                            </li>
+                            <li><a href="#"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">Department</a>
+                            </li>
+                            <li><a href="#"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">Specialists</a>
+                            </li>
+                            <li><a href="#"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">Services</a>
+                            </li>
+                            <li><a href="#"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">Surgery
+                                    Packages</a></li>
+                        </ul>
+                    </nav>
+
+                    <div class="button-container hidden md:flex space-x-3 pb-2 shrink-0">
+                        <div
+                            class="bg-white text-gray-800 px-4 py-1.5 text-sm font-black rounded-md text-center shadow-md">
+                            <a href="#">REPORT</a>
+                        </div>
+                        <div
+                            class="bg-white text-gray-800 font-black px-4 py-1.5 text-sm rounded-md text-center shadow-md">
+                            <a href="#">HIMS REPORT</a>
+                        </div>
+                    </div>
+
+                    <button id="menu-btn" class="md:hidden focus:outline-none ml-0 mr-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+
+        btn.addEventListener('click', () => {
+            // Toggle menu visibility and change layout for mobile view
+            menu.classList.toggle('hidden');
+            // The mobile menu display will need further styling (e.g., full-width background) 
+            // but this fixes the button-wrapping issue on desktop/wide screens.
+        });
+    </script>
+</body>
+
+</html>

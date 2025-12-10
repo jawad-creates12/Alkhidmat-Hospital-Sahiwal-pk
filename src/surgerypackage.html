@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Affordable, standardized surgery packages for all major procedures. Compare costs and details of different surgeries.">
+<meta name="keywords" content="surgery packages, normal delivery, appendectomy, hysterectomy, laparoscopy, healthcare, medical packages">
+<meta name="author" content="Your Clinic Name">
+<title>Surgery Packages</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f6f9fc;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.5;
+    color: #333;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  main {
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  header h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: #005f94;
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    padding-bottom: 4px;
+  }
+
+  header h1::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    border-radius: 10px;
+    background-color: #005f94;
+    transition: all 1s ease-in-out;
+    transform: translateX(-50%);
+  }
+
+  header h1:hover::after {
+    width: 100%;
+    left: 0;
+    transform: none;
+  }
+
+  header p {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: #666;
+    margin-bottom: 30px;
+  }
+
+  .grid {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @media (max-width: 900px) {
+    .grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 600px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+article.card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-left: 5px solid #00a8e8;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out; 
+  color: #333; 
+}
+
+article.card .title,
+article.card .price {
+  transition: color 0.5s ease-in-out; 
+}
+
+article.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  background-color: #005f94;
+  color: white;
+  border: none;
+}
+
+article.card:hover .title,
+article.card:hover .price {
+  color: white;
+}
+
+
+
+
+  .title {
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: #0077b6;
+    cursor: pointer;
+  }
+  
+  .price {
+    font-size: clamp(1rem, 1.8vw, 1.3rem);
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 0.8rem;
+    cursor: pointer;
+  }
+
+  .btn-container {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  button {
+    background: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 8px 25px;
+    transition: 0.3s;
+    min-width: 100px;
+  }
+
+  button:hover {
+    background: #005f94;
+  }
+
+
+  .hidden {
+    display: none;
+  }
+</style>
+
+</head>
+
+<body>
+
+<main>
+  <header>
+    <h1>Surgery Packages</h1>
+    <p>Affordable, standardized surgery packages for all major procedures.</p>
+  </header>
+
+  <section class="grid" id="packageGrid">
+
+    <article class="card">
+      <div class="title">Normal Delivery (SVD)</div>
+      <div class="price">Rs 15,000</div>
+    </article>
+
+    <article class="card">
+      <div class="title">SP GA</div>
+      <div class="price">Rs 32,000</div>
+    </article>
+
+    <article class="card">
+      <div class="title">SP GA 1st & 2nd</div>
+      <div class="price">Rs 38,000</div>
+    </article>
+
+    <article class="card">
+      <div class="title">Appendectomy</div>
+      <div class="price">Rs 24,900</div>
+    </article>
+
+    <article class="card">
+      <div class="title">Fistula Surgery</div>
+      <div class="price">Rs 27,390</div>
+    </article>
+
+    <article class="card">
+      <div class="title">Fissure Surgery</div>
+      <div class="price">Rs 27,390</div>
+    </article>
+
+    <article class="card">
+      <div class="title">Hysterectomy</div>
+      <div class="price">Rs 27,350</div>
+    </article>
+
+    <article class="card">
+      <div class="title">Lapcholy</div>
+      <div class="price">Rs 42,330</div>
+    </article>
+
+    <article class="card hidden">
+      <div class="title">Lipoma</div>
+      <div class="price">Rs 8,710</div>
+    </article>
+
+    <article class="card hidden">
+      <div class="title">Laparotomy</div>
+      <div class="price">Rs 42,330</div>
+    </article>
+
+    <article class="card hidden">
+      <div class="title">Vaginal Hysterectomy</div>
+      <div class="price">Rs 37,350</div>
+    </article>
+
+    <article class="card hidden">
+      <div class="title">Myomectomy</div>
+      <div class="price">Rs 37,350</div>
+    </article>
+
+    <article class="card hidden">
+      <div class="title">D & C</div>
+      <div class="price">Rs 8,000</div>
+    </article>
+
+    <article class="card hidden">
+      <div class="title">Angiography</div>
+      <div class="price">Rs 25,000</div>
+    </article>
+
+    <article class="card hidden">
+      <div class="title">Single Stand</div>
+      <div class="price">Rs 211,650</div>
+    </article>
+
+    <article class="card hidden">
+      <div class="title">Double Stand</div>
+      <div class="price">Rs 311,250</div>
+    </article>
+
+    <article class="card hidden">
+      <div class="title">Triple Stand</div>
+      <div class="price">Rs 373,500</div>
+    </article>
+
+  </section>
+
+  <div class="btn-container">
+    <button id="moreBtn" onclick="togglePackages(true)">More…</button>
+    <button id="lessBtn" onclick="togglePackages(false)" style="display:none;">Show Less</button>
+  </div>
+
+</main>
+
+<script>
+  function togglePackages(showMore) {
+    const hiddenCards = document.querySelectorAll('.card.hidden');
+    const moreBtn = document.getElementById('moreBtn');
+    const lessBtn = document.getElementById('lessBtn');
+
+    if(showMore) {
+      hiddenCards.forEach(card => card.style.display = 'block');
+      moreBtn.style.display = 'none';
+      lessBtn.style.display = 'inline-block';
+    } else {
+      hiddenCards.forEach(card => card.style.display = 'none');
+      moreBtn.style.display = 'inline-block';
+      lessBtn.style.display = 'none';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }
+</script>
+
+</body>
+</html>

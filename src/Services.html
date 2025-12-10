@@ -1,0 +1,228 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comprehensive medical services at our hospital including specialized consultations, surgeries, diagnostics, and 24/7 emergency care.">
+    <title>Our Medical Services | Comprehensive Healthcare Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Custom Color Scheme for Hospital Website -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'hospital-blue': '#0d47a1',
+                        'hospital-light-blue': '#2196f3',
+                        'hospital-teal': '#0097a7',
+                        'hospital-neutral': '#f5f7fa',
+                        'hospital-text-dark': '#2c3e50',
+                        'hospital-text-light': '#546e7a',
+                    },
+                    fontFamily: {
+                        'opensans': ['Open Sans', 'sans-serif'],
+                        'poppins': ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="p-6 md:p-10 bg-hospital-neutral font-opensans text-hospital-text-dark">
+
+    <main class="max-w-7xl mx-auto">
+        <!-- Main Heading Section -->
+        <header class="text-center mb-12 md:mb-16">
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-hospital-blue mb-4 relative inline-block mx-auto pb-4 after:content-[''] after:absolute after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:w-20 after:h-1 after:bg-hospital-teal">
+                Our Services
+            </h1>
+            <p class="text-lg md:text-xl text-hospital-text-light max-w-3xl mx-auto mt-6">
+                We provide comprehensive medical care with state-of-the-art technology and compassionate expertise across all major specialties.
+            </p>
+        </header>
+
+        <!-- Services Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+            
+            <!-- Service 1: Dental Imaging -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/Dental xray.jpeg" alt="Dental X-Ray imaging procedure" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Dental X-Ray & OPG</h2>
+                    <p class="text-hospital-text-light">Advanced digital imaging for precise dental diagnostics and treatment planning with safety and comfort.</p>
+                </div>
+            </article>
+
+            <!-- Service 2: Gynecology -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/deliveryroom.jpeg" alt="Gynecology and obstetric care" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Gynecology & Obstetrics</h2>
+                    <p class="text-hospital-text-light">Comprehensive women's health care from routine consultations to advanced surgical procedures.</p>
+                </div>
+            </article>
+
+            <!-- Service 3: ENT -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/audiologist-vs-ent.jpeg" alt="ENT consultation and treatment" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">ENT Care</h2>
+                    <p class="text-hospital-text-light">Expert diagnosis and treatment for ear, nose, and throat conditions across all age groups.</p>
+                </div>
+            </article>
+
+            <!-- Service 4: Orthopedics -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/knee-ligament-Orthopedic.jpeg" alt="Orthopedic consultation and surgery" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Orthopedics</h2>
+                    <p class="text-hospital-text-light">Specialized care for bones, joints, and muscles to restore mobility and reduce pain.</p>
+                </div>
+            </article>
+
+            <!-- Service 5: Urology -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/urologist.jpeg" alt="Urology services and treatments" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Urology</h2>
+                    <p class="text-hospital-text-light">Advanced care for urinary and male reproductive health with confidential treatment.</p>
+                </div>
+            </article>
+
+            <!-- Service 6: Pediatrics -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/Pediatric-Surgery.jpeg" alt="Pediatric care for children" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Pediatrics</h2>
+                    <p class="text-hospital-text-light">Specialized medical and surgical care tailored to children's unique health needs.</p>
+                </div>
+            </article>
+
+            <!-- Service 7: Surgery -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/LaproscopicSurgery.jpeg" alt="Laparoscopic surgical procedures" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Advanced Surgery</h2>
+                    <p class="text-hospital-text-light">Minimally invasive laparoscopic and general surgical procedures for faster recovery.</p>
+                </div>
+            </article>
+
+            <!-- Service 8: Dermatology -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/Dermatologist.jpeg" alt="Dermatology and skin care" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Dermatology</h2>
+                    <p class="text-hospital-text-light">Comprehensive skin, hair, and nail care with advanced treatment solutions.</p>
+                </div>
+            </article>
+
+            <!-- Service 9: Nursery -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/Nursery1.jpeg" alt="Hospital nursery for newborns" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Newborn Nursery</h2>
+                    <p class="text-hospital-text-light">Specialized neonatal care in a safe, nurturing environment for newborns.</p>
+                </div>
+            </article>
+
+            <!-- Service 10: Ultrasonography -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/ultrasound.jpeg" alt="Ultrasound diagnostic imaging" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Ultrasonography</h2>
+                    <p class="text-hospital-text-light">Safe, non-invasive imaging for accurate diagnosis and monitoring.</p>
+                </div>
+            </article>
+
+            <!-- Service 11: 24/7 OPD -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/OPD24.jpeg" alt="24 hour outpatient department" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">24-Hour OPD</h2>
+                    <p class="text-hospital-text-light">Round-the-clock medical consultations and non-emergency care.</p>
+                </div>
+            </article>
+
+            <!-- Service 12: Evening Clinics -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/evening.jpeg" alt="Evening specialist clinics" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Evening Clinics</h2>
+                    <p class="text-hospital-text-light">Convenient specialist consultations beyond regular working hours.</p>
+                </div>
+            </article>
+
+            <!-- Service 13: Physiotherapy -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/Stock_Physio.jpeg" alt="Physiotherapy and rehabilitation" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Physiotherapy</h2>
+                    <p class="text-hospital-text-light">Personalized rehabilitation for mobility restoration and pain relief.</p>
+                </div>
+            </article>
+
+            <!-- Service 14: Digital X-Ray -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/Digital Xray.jpeg" alt="Digital X-Ray imaging" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Digital X-Ray</h2>
+                    <p class="text-hospital-text-light">High-quality imaging with minimal radiation exposure for precise diagnosis.</p>
+                </div>
+            </article>
+
+            <!-- Service 15: Patient Rooms -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/luxuryWardRoom.jpg" alt="Hospital wards and private rooms" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Patient Accommodation</h2>
+                    <p class="text-hospital-text-light">Comfortable wards and private rooms for a healing hospital stay.</p>
+                </div>
+            </article>
+
+            <!-- Service 16: Ambulance -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/Ambulance.jpeg" alt="24/7 ambulance services" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Emergency Ambulance</h2>
+                    <p class="text-hospital-text-light">24/7 emergency transport with advanced life-support systems.</p>
+                </div>
+            </article>
+
+            <!-- Service 17: Medical Camps -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/free medical camp.jpeg" alt="Free community medical camps" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Community Health Camps</h2>
+                    <p class="text-hospital-text-light">Free medical check-ups and screenings for community wellness.</p>
+                </div>
+            </article>
+
+            <!-- Service 18: Operation Theatre -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/operationTheatre.jpeg" alt="Modern operation theatre" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Operation Theatre</h2>
+                    <p class="text-hospital-text-light">State-of-the-art surgical facilities with strict safety protocols.</p>
+                </div>
+            </article>
+
+            <!-- Service 19: Labor Rooms -->
+            <article class="bg-white rounded-lg overflow-hidden transition-all duration-300 hover:translate-y-[-5px] hover:shadow-xl">
+                <img src="assets/images/LabourRoom.jpeg" alt="Hospital labor and delivery rooms" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h2 class="text-xl font-semibold text-hospital-blue mb-3 font-poppins">Labor & Delivery</h2>
+                    <p class="text-hospital-text-light">Safe, modern birthing facilities with compassionate obstetric care.</p>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+</body>
+
+</html>
+</body>
+</html>

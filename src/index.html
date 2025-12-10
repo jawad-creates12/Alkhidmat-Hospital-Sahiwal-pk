@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Responsive Header</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+       
+        .header-main-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: flex-end; 
+        }
+
+        .header-content {
+            
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 0 1rem;
+        }
+
+        .top-info-bar {
+           
+            font-size: 11px;
+            font-weight: bold;
+            color: seashell;
+            padding-top: 5px;
+            padding-bottom: 2px;
+        }
+
+        .nav-buttons-row {
+         
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-grow: 1;
+        }
+
+        
+        #menu {
+            flex-grow: 1; 
+            padding-right: 1rem; 
+        }
+
+        .nav-buttons-row .button-container {
+           
+            flex-shrink: 0; 
+            margin-bottom: 5px; 
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="w-full bg-[#0060aa]">
+        <div class="header-main-container">
+
+            <div class="logo-container shrink-0">
+                <img src="/logo.png" alt="Logo" class="w-24 h-auto object-contain" />
+            </div>
+
+            <div class="header-content">
+
+                <div class="top-info-bar pb-5">
+                    FOR APPOINTMENT / INFORMATION 0335-4220080, 040-4220080
+                </div>
+
+                <div class="nav-buttons-row">
+
+                    <nav id="menu" class="hidden md:flex md:items-center text-gray-100 pb-7 md:w-auto">
+                        <ul class="flex flex-col md:flex-row gap-8 pl-20  md:space-x-4 list-none">
+                            <li><a href="#"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">Home</a>
+                            </li>
+                            <li><a href="Aboutus.html"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">About</a>
+                            </li>
+                            <li><a href="dept.html"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">Department</a>
+                            </li>
+                            <li><a href="spesialist.html"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">Specialists</a>
+                            </li>
+                            <li><a href="Services.html"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">Services</a>
+                            </li>
+                            <li><a href="surgerypackage.html"
+                                    class="block py-2 md:py-0 text-[18px] font-medium hover:text-yellow-500 transition duration-300 ease-in-out">Surgery
+                                    Packages</a></li>
+                        </ul>
+                    </nav>
+
+                    <div class="button-container hidden md:flex space-x-3 pb-2 shrink-0">
+                        <div
+                            class="bg-white text-gray-800 px-4 py-1.5 text-sm font-black rounded-md text-center shadow-md hover:bg-red-700">
+                            <a href="HImsreport.html">REPORT</a>
+                        </div>
+                        <div
+                            class="bg-white text-gray-800 font-black px-4 py-1.5 text-sm rounded-md text-center shadow-md hover:bg-red-700 ">
+                            <a href="HImsreport.html">HIMS REPORT</a>
+                        </div>
+                    </div>
+
+                    <button id="menu-btn" class="md:hidden focus:outline-none ml-0 mr-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+     <div id="slideshow">
+    <img src="/src/dept/home.pics/hosptal under.jpeg" alt="Hospital">
+    <img src="/src/dept/home.pics/hosptal.jpeg" alt="hospital">
+    <img src="/src/dept/home.pics/man2.jpeg" alt="hospital">
+    <img src="/src/dept/home.pics/hosptal.jpeg" alt="hospital">
+    <img src="/src/dept/home.pics/people.jpeg" alt="hospital">
+    <button id="nextBtn">Next</button>
+  </div>
+  <div class="services">
+        <div class="service">
+            <img src="/src/dept/home.pics/do.png" alt="">
+            <h3>Gynae/General/Dental 24/7</h3>
+        </div>
+        <div class="service">
+            <img src="/src/dept/home.pics/2.png" alt="">
+            <h3>Affordable packages for every kind of surgery</h3>
+        </div>
+        <div class="service">
+            <img src="/src/dept/home.pics/32.png" alt="">
+            <h3>Consultant OPD Visits</h3>
+        </div>
+        <div class="service">
+            <img src="/src/dept/home.pics/42.png" alt="">
+            <h3>Gynae/General/Dental 24/7</h3>
+        </div>
+  </div>
+     <section class="bg-[#f4f4f4]">
+        <div class="text-center mb-12">
+            <span class="text-4xl font-bold text-gray-800 mb-4 rounded-lg p-1 ">Our Specialists
+            </span>
+            <p class="text-gray-600 max-w-2xl mx-auto">Meet our team of highly qualified medical professionals dedicated
+                to providing exceptional healthcare services.</p>
+        </div>
+        <div id="Main_Specialists_cards" class="flex flex-wrap gap-6 w-full justify-center items-center">
+            
+            <!-- Dr. Ahsan Nawaz -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64  cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets/Dr_Ahsan_Nawaz.png" alt="Dr. Ahsan Nawaz">
+                <div class="p-5 ">
+                    <span class="text-xl">Dr. Ahsan Nawaz</span>
+                    <a href="#"><div class="text-blue-600">Cardiologist</div></a>
+                    <span >Experienced orthopedic specialist with 7 years of practice, providing expert care in spine surgery, knee replacement, and trauma management.</span>
+                </div>
+            </div>
+
+            <!-- Dr. Sehrish Muzafar -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets11/Dr_ Sehrish_Muzafar.png" alt="Dr. Sehrish Muzafar">
+                <div class="p-5">
+                <span class="text-xl">Dr. Sehrish Muzafar</span>
+             <a href="#"><div class="text-blue-600">Gynecologist</div></a>
+                <span >Experienced gynecologist with over 13 years of professional practice, dedicated to providing trusted and comprehensive women’s healthcare.</span>
+                </div>
+            </div>
+
+            <!-- Dr. Sobial Gul --> 
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets11/Dr_Sobial_Gul.png" alt="Dr. Sobial Gul">
+                <div class="p-5">
+                <span class="text-xl">Dr. Sobial Gul</span>
+                a<div class="text-blue-600">Gynecologist</div>
+                <span >Experienced gynecologist with over 12 years of practice in women's health. Dedicated to providing comprehensive care for pregnancy, infertility, and reproductive issues.</span>
+                </div>
+            </div>
+
+            <!-- Dr. Asim Rasool -->
+               <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets11/Dr.Asim Rasool.png" alt="Dr. Asim Rasool">
+                <div class="p-5">
+                <span class="text-xl">Dr. Asim Rasool</span>
+                <div class="text-blue-600">Orthopadic Surgeon</div>
+                <span >Experienced orthopedic surgeon with over 16 years of practice in bone, joint, and trauma surgery. Dedicated to providing comprehensive care for mobility restoration.</span>
+                </div>
+            </div>
+
+            <!-- Dr. Muhammad Luqman -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets11/Dr. Muhammad Luqman.png" alt="Dr. Muhammad Luqman">
+                <div class="p-5">
+                <span class="text-xl">Dr. Muhammad Luqman</span>
+                <div class="text-blue-600">Psychologist</div>
+                <span >Experienced psychologist with PhD in clinical psychology. Dedicated to providing compassionate mental health support for anxiety, OCD, and wellness.</span>
+                </div>
+            </div>
+
+            <!-- Dr. Anwar ul Haq Sheikh -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets11/Dr. Anwar ul Haq Sheikh.jpg" alt="Dr. Anwar ul Haq Sheikh">
+                <div class="p-5">
+                <span class="text-xl">Dr. Anwar ul Haq Sheikh</span>
+                <div class="text-blue-600">Consultant Pathologist</div>
+                <span >Experienced pediatrician with highly specialized practice in child health and neonatology. Dedicated to providing compassionate care for children's well-being.</span>
+                </div>
+            </div>
+
+            <!-- Dr. Zubair Tariq -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets11/Dr. Ahsan Anwar Sheikh.png" alt="Dr. Ahsan Anwar Sheikh">
+                <div class="p-5">
+                <span class="text-xl">Dr. Zubair Tariq</span>
+                <div class="text-blue-600">Interventional Cardiologist</div>
+                <span >Experienced dermatologist specializing in aesthetic skin care and hair treatments. Dedicated to providing advanced solutions for acne, scars, and hair loss.</span>
+                </div>
+            </div>
+
+            <!-- Dr. Asad Sharif -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets11/Dr. Zubair Tariq.png" alt="Dr. Zubair Tariq">
+                <div class="p-5">
+                <span class="text-xl">Dr. Zubair Tariq</span>
+                <div class="text-blue-600">PInterventional Cardiologist</div>
+                <span >Expert interventional cardiologist specializing in angiography and angioplasty. Dedicated to comprehensive heart care and emergency cardiac services.</span>
+                </div>
+            </div>
+            <!-- Dr. Ammad Abbassi -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets11/Dr. Ammad Abbassi.png" alt="Dr. Ammad Abbassi">
+                <div class="p-5">
+                <span class="text-xl">Dr. Ammad Abbassi</span>
+                <div class="text-blue-600">Interventional Cardiologist</div>
+                <span >Experienced interventional cardiologist with over 15 years of practice. Dedicated to comprehensive cardiac care including angiography and angioplasty.</span>
+                </div>
+            </div>
+
+            <!-- Dr. Muhammad Saleem -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets11/Dr. Muhammad Saleem.png" alt="Dr. Muhammad Saleem">
+                <div class="p-5">
+                <span class="text-xl">Dr. Muhammad Saleem</span>
+                <div class="text-blue-600">Interventional Cardiologist</div>
+                <span >USA-certified interventional cardiologist and Assistant Professor. Dedicated to advanced heart procedures and comprehensive cardiac care.</span>
+                </div>
+            </div>
+            <!-- Dr. Ahsan Anwar Sheikh -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets11/Dr. Ahmad Ayaz.png" alt="Dr. Ahmad Ayaz">
+                <div class="p-5">
+                <span class="text-xl">Dr. Ahmad Ayaz</span>
+                <div class="text-blue-600">Nephrologist</div>
+                <span >Expert nephrologist and kidney transplant physician specializing in complex renal disorders. Dedicated to personalized kidney health management and dialysis care.</span>
+                </div>
+            </div>
+            <!-- Dr. Waqas Arshad -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer">
+                <img class="w-64 rounded-lg" src="/assets11/Dr. Waqas Arshad.png" alt="Dr. Waqas Arshad">
+                <div class="p-5">
+                <span class="text-xl">Dr. Waqas Arshad</span>
+                <div class="text-blue-600">Neurophysician</div>
+                <span >Experienced neurophysician with over 9 years of practice in neurology. Dedicated to comprehensive care for brain disorders, epilepsy, and stroke management.</span>
+                </div>
+            </div>
+
+            <!-- Dr. Amna Arooj -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer ">
+                <img class="w-64 rounded-lg" src="/assets11/Dr. Amna Arooj.png" alt="Dr. Amna Arooj">
+                <div class="p-5">
+                <span class="text-xl">Dr. Amna Arooj</span>
+                <div class="text-blue-600">Consultant Pathologist</div>
+                <span >Experienced consultant pathologist specializing in hematology and chemical pathology. Dedicated to precise diagnostics and laboratory excellence.​.</span>
+                </div>
+            </div>
+            <!-- Dr. Sajjad Hussain Sabir -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 w-64 cursor-pointer ">
+                <img class="w-64 rounded-lg" src="/assets11/Dr. Sajjad Hussain Sabir.png" alt="Dr. Sajjad Hussain Sabir">
+                <div class="p-5">
+                <span class="text-xl">Dr. Sajjad Hussain Sabir</span>
+                <div class="text-blue-600">Gastroenterologist</div>
+                <span >Experienced gastroenterologist and Assistant Professor specializing in liver, hepatitis, and GI disorders. Dedicated to comprehensive digestive health care</span>
+                </div>
+            </div>
+        </div>
+    </section>
+     <footer class="bg-gray-100 py-16 text-gray-600 font-sans relative mt-100">
+      <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+
+        <!-- About Section -->
+        <div>
+          <h3 class="text-gray-600 text-xl font-medium mb-6 uppercase">About Alkhidmat Health Foundation</h3>
+          <p class="text-justify text-gray-400 text-sm leading-relaxed">
+            Prof. Dr. Muhammad Zahid Latif, Chairman of Alkhidmat Health Foundation, has consistently emphasized the
+            organization's commitment to enhancing healthcare services in Pakistan. In various addresses, he has
+            highlighted the importance of collaboration, innovation, and accessibility in healthcare. In April 2024,
+            during the signing of a Memorandum of Understanding (MoU) between Alkhidmat Health Foundation and the
+            Pakistan Islamic Medical Association (PIMA), Dr. Latif underscored the significance of partnerships in
+            expanding healthcare access. This collaboration aims to enhance the Alkhidmat Digital Health Services (ADHS)
+            project by incorporating specialist doctors and consultants, thereby strengthening the initiative's capacity
+            to deliver quality healthcare services digitally.
+          </p>
+        </div>
+
+        <!-- Quick Links Section -->
+        <div>
+          <h3 class="text-gray-600 text-xl font-medium mb-6 uppercase">Quick Links</h3>
+          <ul class="space-y-3 text-gray-500">
+            <li><a href="#" class="hover:text-gray-800 transition">Home</a></li>
+            <li><a href="#" class="hover:text-gray-800 transition">Consultants</a></li>
+            <li><a href="#" class="hover:text-gray-800 transition">Packages</a></li>
+            <li><a href="#" class="hover:text-gray-800 transition">Facilities</a></li>
+            <li><a href="HImsreport.html" class="hover:text-gray-800 transition">Patient Report</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-gray-600 text-xl font-medium mb-6 uppercase">Our Location</h3>
+          <p class="text-gray-500 mb-6">
+            Al-Khidmat Hospital, 26A Jamia Faridia Road, Sahiwal, Pakistan
+          </p>
+          <ul class="space-y-4 text-gray-500">
+            <li class="flex items-center gap-3">
+              <div class="bg-gray-600 text-white p-2 rounded-full w-8 h-8 flex items-center justify-center shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                  stroke="currentColor" class="size-4">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0h18M5.25 12h13.5h-13.5v6H6V12h-.75z" />
+                </svg>
+              </div>
+              <span>Services available 24/7</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <div class="bg-gray-600 text-white p-2 rounded-full w-8 h-8 flex items-center justify-center shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                  stroke="currentColor" class="size-4">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25z" />
+                </svg>
+              </div>
+              <span>040-4220080</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <div class="bg-gray-600 text-white p-2 rounded-full w-8 h-8 flex items-center justify-center shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                  stroke="currentColor" class="size-4">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                </svg>
+              </div>
+              <span>info@alkhidmathospitalswl.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Scroll to Top Button -->
+      <a href="#"
+        class="absolute bottom-6 right-6 bg-black text-white p-3 rounded shadow-lg hover:bg-gray-800 transition"
+        aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+          class="size-5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+        </svg>
+      </a>
+    </footer>
+  </div>
+    
+    <script>
+        const slides = document.querySelectorAll('#slideshow img');
+    let index = 0;
+
+    function showSlide() {
+      slides.forEach(s => s.style.display = 'none');
+      slides[index].style.display = 'block';
+      index = (index + 1) % slides.length;
+    }
+
+    showSlide();
+    setInterval(showSlide, 10000);
+
+    document.getElementById('nextBtn').addEventListener('click', showSlide);
+       
+    </script>
+</body>
+
+</html>
